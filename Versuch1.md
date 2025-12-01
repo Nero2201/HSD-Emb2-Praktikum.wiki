@@ -63,8 +63,8 @@ Für die Versuche stehen zwei verschiedene Mikrocontroller (ATmega328P auf einem
 
 Die Boards werden mit dem MicroUSB-Kabel an den PC angeschlossen und werden darüber auch mit der nötigen Betriebsspannung versorgt.
 
-<img width="300" alt="seeduino_5v" src="https://github.com/user-attachments/assets/c486f5c3-d531-430e-bcaa-2c10c7381146" />
-<img width="300" alt="due_3v3" src="https://github.com/user-attachments/assets/a9ef9bf3-49fe-4c61-b9a7-c61b2956b11a" />
+<img width="400" alt="seeduino_5v" src="https://github.com/user-attachments/assets/c486f5c3-d531-430e-bcaa-2c10c7381146" />
+<img width="400" alt="due_3v3" src="https://github.com/user-attachments/assets/a9ef9bf3-49fe-4c61-b9a7-c61b2956b11a" />
 
 
 ## 4 Versuchsdurchführung
