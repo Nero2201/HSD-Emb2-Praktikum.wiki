@@ -1,4 +1,5 @@
-# Anleitung Git </br> Speicherung des eigenen Codes mithilfe von git und GitHub
+# Anleitung Git
+## Speicherung des eigenen Codes mithilfe von git und GitHub
 
 Git ist ein Tool zum Verwalten und Speichern von Code. Es hat viele Vorteile im Vergleich zu einer üblichen Cloud. Es ermöglicht das Nachverfolgen von Änderungen sowie das Wiederherstellen und Anzeigen alter Versionen verschiedener Code-Abschnitte.
 
