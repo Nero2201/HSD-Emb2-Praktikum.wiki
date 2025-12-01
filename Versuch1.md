@@ -1,10 +1,7 @@
-<img src="https://github.com/user-attachments/assets/ee957726-a971-4228-80aa-eb613d5ee2a3#gh-dark-mode-only" width="512">
-<img src="https://github.com/user-attachments/assets/e1048d2f-873f-4170-ba79-cb7fb7549ccf#gh-light-mode-only" width="512">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/ee957726-a971-4228-80aa-eb613d5ee2a3">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/e1048d2f-873f-4170-ba79-cb7fb7549ccf">
-  <img alt="Aufbau des Versuchs" src="https://github.com/user-attachments/assets/e1048d2f-873f-4170-ba79-cb7fb7549ccf" width="512">
+  <img alt="HSD Logo" src="https://github.com/user-attachments/assets/e1048d2f-873f-4170-ba79-cb7fb7549ccf" width="512">
 </picture>
 
 # Embedded Systems II – Praktikum </br></br> Versuch 1 
