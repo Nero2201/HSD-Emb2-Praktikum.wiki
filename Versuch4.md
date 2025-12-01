@@ -60,17 +60,17 @@ Die beiden Kästchen bei „Show verbose output during“ sind sinnvollerweise a
 https://raw.githubusercontent.com/Seeed-Studio/Seeed_Platform/master/package_legacy_seeeduino_boards_index.json
 https://files.seeedstudio.com/arduino/package_seeeduino_boards_index.json
 ```
-<img width="1300" height="775" alt="7" src="https://github.com/user-attachments/assets/a0f86d38-1947-424f-9e4b-b53d1a7ad80f" />
+<img width="1300" alt="7" src="https://github.com/user-attachments/assets/a0f86d38-1947-424f-9e4b-b53d1a7ad80f" />
 
 <img width="1300" height="775" alt="8" src="https://github.com/user-attachments/assets/dcfdfabe-dadf-487c-bd18-95dee37a854a" />
 
 Im Board Manager wird danach esp32 by Espressif Systems ausgewählt.
 
-<img width="1300" height="775" alt="9" src="https://github.com/user-attachments/assets/6d984d4a-d9f1-4000-a3a2-4a36cd8f4038" />
+<img width="1300" alt="9" src="https://github.com/user-attachments/assets/6d984d4a-d9f1-4000-a3a2-4a36cd8f4038" />
 
 Das passende Board XIAO_ESP32C6 wird im Drop-Down-Menü Select Board eingestellt.
 
-<img width="1300" height="775" alt="10" src="https://github.com/user-attachments/assets/469d59d9-4050-4217-aab1-41f8a5939b6b" />
+<img width="1300" alt="10" src="https://github.com/user-attachments/assets/469d59d9-4050-4217-aab1-41f8a5939b6b" />
 
 Die Entwicklungsumgebung ist nun bereit.
 
@@ -79,11 +79,11 @@ Bibliotheken, die über den Library Manager geladen werden können.
 
 Adafruit NeoPixel by Adafruit:
 
-<img width="1300" height="775" alt="1" src="https://github.com/user-attachments/assets/ca1d643b-d9db-4177-8bc6-6fb3a49a43bd" />
+<img width="1300" alt="1" src="https://github.com/user-attachments/assets/ca1d643b-d9db-4177-8bc6-6fb3a49a43bd" />
 
 U8g2 by oliver:
 
-<img width="1300" height="775" alt="0" src="https://github.com/user-attachments/assets/f9164d34-b7c4-4986-8787-d4f0c6691abc" />
+<img width="1300" alt="0" src="https://github.com/user-attachments/assets/f9164d34-b7c4-4986-8787-d4f0c6691abc" />
 
 Damit die Konfiguration des XIAO_ESP32C6 passend ist, müssen noch unter Tools folgende
 Einstellungen getroffen werden:
