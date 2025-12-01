@@ -48,10 +48,10 @@ Erstellen Sie ein Repository mit dem Namen *„ES II Praktikum Gruppe \<Nummer\>
 Falls Ihnen ihr Gruppenpartner oder Ihre Gruppenpartnerin bekannt ist, fügen Sie sich gegenseitig als **Collaborators** zu ihren Repositorys hinzu. Wenn nicht, holen Sie diesen Schritt zu Beginn des Versuches nach. Da während des Versuchs das Versionskontrollsystem Git mit der Kommandozeile bedient werden soll, können Sie Ihre Kenntnisse im Umgang mit der Kommandozeile hier spielerisch auffrischen: [Wargames](https://overthewire.org/wargames/)
 
 ## 3 Hardware
-<div style="display:flex; gap:10px;">
-<img style="width:50%;" alt="seeeduino_v422" src="https://github.com/user-attachments/assets/398c29da-dc33-4d41-8c95-b3c22709ec7d" />
-<img style="width:50%;" alt="arduino_due2" src="https://github.com/user-attachments/assets/f631eaf8-1ee9-4ccb-8bf7-499dc70bf6e8" />
-</div>
+
+<img width="300" alt="seeeduino_v422" src="https://github.com/user-attachments/assets/398c29da-dc33-4d41-8c95-b3c22709ec7d" />
+<img width="300" alt="arduino_due2" src="https://github.com/user-attachments/assets/f631eaf8-1ee9-4ccb-8bf7-499dc70bf6e8" />
+
 Für die Versuche stehen zwei verschiedene Mikrocontroller (ATmega328P auf einem SeeeduinoV4-Board (rot), ARM Cortex M0 auf einem Arduino Due (grün)) zur Verfügung. Zur Erweiterung mit Sensoren und Aktoren können Sie das Grove-Starter Kit nutzen. Achten Sie darauf, dass der Schiebeschalter auf die korrekte Spannung gestellt ist, bevor Sie das Board mit dem PC verbinden.
 
 <picture>
