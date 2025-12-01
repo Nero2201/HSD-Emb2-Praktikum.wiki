@@ -62,7 +62,7 @@ https://files.seeedstudio.com/arduino/package_seeeduino_boards_index.json
 ```
 <img width="1300" alt="7" src="https://github.com/user-attachments/assets/a0f86d38-1947-424f-9e4b-b53d1a7ad80f" />
 
-<img width="1300" height="775" alt="8" src="https://github.com/user-attachments/assets/dcfdfabe-dadf-487c-bd18-95dee37a854a" />
+<img width="1300" alt="8" src="https://github.com/user-attachments/assets/dcfdfabe-dadf-487c-bd18-95dee37a854a" />
 
 Im Board Manager wird danach esp32 by Espressif Systems ausgewählt.
 
